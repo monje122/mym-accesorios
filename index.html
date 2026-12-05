@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#18181A">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>M&M ACCESORIOS | Alfombras 5D & Floorliners de Alta Calidad</title>
+  <meta name="description" content="Tienda especializada en alfombras termoformadas 5D y Floorliners a la medida para todo tipo de vehículos en Venezuela. Envíos nacionales. WhatsApp: +584143924368">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Google Fonts for sleek automotive typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Outfit', 'Montserrat', sans-serif; }
+    h1, h2, h3, .brand-title-main { font-family: 'Montserrat', sans-serif; }
+  </style>
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="top-bar-shipping">
+      🇻🇪 Envíos a toda Venezuela: <strong>MRW, Zoom, Tealca, Domesa</strong>
+    </div>
+    <div class="top-bar-right">
+      <div class="top-bar-rate" id="header-bcv-rate">
+        Tasa BCV: 54.20 Bs/$
+      </div>
+      <a href="https://wa.me/584143924368" target="_blank" class="top-bar-wa">
+        <span>WhatsApp: +58 414-3924368</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo" title="MYM Autoaccesorios">
+        <img src="assets/logo.png" alt="MYM Autoaccesorios" class="brand-logo-img">
+      </a>
+
+      <!-- Actions -->
+      <div class="nav-actions">
+        <!-- Admin Panel Button -->
+        <button class="btn btn-admin nav-btn-compact" onclick="toggleAdminPanel()" title="Panel de Administración y Ventas">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          <span class="nav-admin-label">Panel Admin</span>
+        </button>
+
+        <!-- Cart Trigger -->
+        <button class="cart-trigger" onclick="toggleCartDrawer()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="nav-cart-label">Carrito</span>
+          <span class="cart-badge" id="cart-badge-count" style="display:none;">0</span>
+        </button>
+
+        <!-- WhatsApp Quick Link -->
+        <a href="https://wa.me/584143924368?text=Hola%20M%26M%20ACCESORIOS%2C%20deseo%20consultar%20disponibilidad%20de%20alfombras" target="_blank" class="btn btn-whatsapp nav-wa-btn" aria-label="WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.777.781 2.788.782h.003c3.181 0 5.768-2.586 5.768-5.766 0-3.18-2.587-5.768-5.769-5.768zm3.385 8.163c-.144.405-.837.774-1.17.822-.312.043-.654.062-1.892-.455-1.583-.659-2.588-2.279-2.666-2.384-.078-.105-.644-.858-.644-1.637 0-.78.406-1.163.551-1.32.144-.158.315-.198.421-.198.106 0 .211.002.304.006.098.005.231-.038.361.275.137.33.468 1.141.509 1.224.041.083.069.18.014.288-.056.107-.084.175-.167.271-.083.097-.175.215-.25.289-.083.082-.17.172-.073.338.097.165.431.71 0.925 1.15.637.568 1.173.743 1.339.825.166.083.263.07.361-.042.098-.112.417-.487.528-.654.111-.166.222-.138.375-.083.153.056.969.457 1.135.54.166.083.277.125.318.194.041.069.041.405-.103.81z"/></svg>
+          <span class="nav-wa-label">WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-tag">
+        ⭐ Catálogo Oficial 2026: KATD 5D & PROMAT Floorliners
+      </div>
+      <h1 class="hero-title">
+        Alfombras a Medida & Floorliners para <span>Tu Vehículo</span>
+      </h1>
+      <p class="hero-desc">
+        Protección total de piso con bordes elevados antiderrames, diseño termoformado milimétrico y materiales impermeables de alta resistencia. Compra directamente y recibe en tu ciudad vía WhatsApp.
+      </p>
+
+      <div class="hero-badges">
+        <div class="hero-badge-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Ajuste Exacto a los Rieles</span>
+        </div>
+        <div class="hero-badge-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>100% Impermeables y Lavables</span>
+        </div>
+        <div class="hero-badge-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Stock Inmediato & Preventa</span>
+        </div>
+        <div class="hero-badge-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Envíos Asegurados a Toda Venezuela</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Catalog Section -->
+  <main class="container">
+    <section class="toolbar-section">
+      <!-- Search Bar -->
+      <div class="search-bar-wrap">
+        <svg class="search-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="search-input" class="search-input" placeholder="Buscar por marca, modelo o año (ej: 4Runner, Hilux, Fortuner, Corolla, Ranger, Tiggo 8, Grand Cherokee)...">
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="filter-controls">
+        <!-- Catalog Line Tabs -->
+        <div class="filter-tabs">
+          <button class="filter-pill active" data-filter-catalog="all" onclick="filterByCatalog('all')">
+            Todos los Catálogos
+          </button>
+          <button class="filter-pill filter-pill-gold" data-filter-catalog="KATD" onclick="filterByCatalog('KATD')">
+            ✨ Alfombras 5D KATD
+          </button>
+          <button class="filter-pill" data-filter-catalog="PROMAT" onclick="filterByCatalog('PROMAT')">
+            🛡️ Floorliners PROMAT
+          </button>
+        </div>
+
+        <!-- Category & Type Tabs -->
+        <div class="filter-tabs">
+          <button class="filter-pill active" data-filter-category="all" onclick="filterByCategory('all')">
+            Todos
+          </button>
+          <button class="filter-pill" data-filter-category="Cabina" onclick="filterByCategory('Cabina')">
+            🚗 Cabina (3 y 4 Pcs)
+          </button>
+          <button class="filter-pill" data-filter-category="Maletero" onclick="filterByCategory('Maletero')">
+            📦 Maletero / Baúl
+          </button>
+        </div>
+
+        <!-- Dropdown Selects -->
+        <div class="filter-selects">
+          <select id="status-select" class="custom-select" onchange="filterByStatus(this.value)">
+            <option value="all">📦 Disponibilidad: Todas</option>
+            <option value="En Stock">✓ En Stock (Entrega Inmediata)</option>
+            <option value="Preventa">⏳ Preventa</option>
+          </select>
+
+          <select id="sort-select" class="custom-select">
+            <option value="brand">Ordenar por: Marca y Modelo</option>
+            <option value="price-asc">Precio: Menor a Mayor</option>
+            <option value="price-desc">Precio: Mayor a Menor</option>
+            <option value="name-asc">Nombre: A - Z</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Quick Brand Chips Carousel -->
+      <div class="brand-chips-wrap">
+        <div class="brand-chips" id="brand-chips-container">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+
+      <!-- Counter & Stats -->
+      <div class="catalog-stats">
+        <div>
+          Mostrando <span class="catalog-count-badge" id="filtered-count">0 productos</span>
+        </div>
+        <div style="font-size:0.8rem; color:var(--primary); font-weight:600;">
+          💡 Precios calculados en USD y Bolívares (Tasa Oficial BCV)
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="product-grid" id="product-grid">
+      <!-- Populated dynamically by app.js -->
+    </section>
+  </main>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-overlay" id="detail-modal">
+    <div class="modal-box modal-box-large">
+      <div class="modal-header">
+        <div class="modal-title" id="detail-modal-title">Detalle del Producto</div>
+        <button class="modal-close" onclick="closeModal('detail-modal')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="detail-modal-body">
+        <!-- Filled dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer Overlay & Sidebar -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay" onclick="if(event.target===this) toggleCartDrawer()">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <div style="display:flex; align-items:center; gap:0.5rem; font-weight:800; font-size:1.15rem; color:#fff;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span>Tu Carrito de Compras</span>
+        </div>
+        <button class="modal-close" onclick="toggleCartDrawer()">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="cart-items" id="cart-drawer-items">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <div class="cart-footer" id="cart-drawer-totals">
+        <!-- Totals & Proceed button rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal (WhatsApp Order Confirmation) -->
+  <div class="modal-overlay" id="checkout-modal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div class="modal-title">
+          <span>Finalizar Pedido vía WhatsApp</span>
+        </div>
+        <button class="modal-close" onclick="closeModal('checkout-modal')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div id="checkout-order-summary"></div>
+
+        <form id="checkout-form" onsubmit="submitCheckout(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Nombre y Apellido *</label>
+              <input type="text" id="co-name" class="form-control" placeholder="Ej: Carlos Pérez" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Teléfono WhatsApp *</label>
+              <input type="tel" id="co-phone" class="form-control" placeholder="Ej: 0412-1234567" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">C.I. / RIF (Opcional para guía)</label>
+              <input type="text" id="co-id" class="form-control" placeholder="Ej: V-18456789">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Ciudad y Estado *</label>
+              <input type="text" id="co-city" class="form-control" placeholder="Ej: Valencia, Carabobo" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Agencia / Método de Entrega *</label>
+              <select id="co-delivery" class="form-control">
+                <option value="MRW (Envío Cobro en Destino)">MRW (Cobro en Destino)</option>
+                <option value="Zoom (Envío Cobro en Destino)">Zoom (Cobro en Destino)</option>
+                <option value="Tealca (Envío Cobro en Destino)">Tealca (Cobro en Destino)</option>
+                <option value="Domesa (Envío Cobro en Destino)">Domesa (Cobro en Destino)</option>
+                <option value="Retiro en Tienda / Entrega Personal">Retiro en Tienda / Entrega Personal</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Método de Pago Preferido *</label>
+              <select id="co-payment" class="form-control">
+                <option value="Pago Móvil (Tasa BCV)">Pago Móvil (Tasa BCV)</option>
+                <option value="Zelle">Zelle (USD)</option>
+                <option value="Efectivo $ (Divisas)">Efectivo $ (Divisas)</option>
+                <option value="Transferencia Bancaria (Banesco/Mercantil/BDV)">Transferencia Bancaria</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Vehículo Exacto (Marca, Modelo, Año y Transmisión)</label>
+            <input type="text" id="co-car-details" class="form-control" placeholder="Ej: Toyota 4Runner TRD 2023 Automática (Para verificar calce exacto)">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Dirección exacta o Agencia de destino / Comentarios</label>
+            <textarea id="co-notes" class="form-control" rows="2" placeholder="Ej: Agencia MRW Av. Bolívar Norte"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-whatsapp" style="width:100%; padding:0.85rem; font-size:1.05rem; font-weight:700;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.777.781 2.788.782h.003c3.181 0 5.768-2.586 5.768-5.766 0-3.18-2.587-5.768-5.769-5.768zm3.385 8.163c-.144.405-.837.774-1.17.822-.312.043-.654.062-1.892-.455-1.583-.659-2.588-2.279-2.666-2.384-.078-.105-.644-.858-.644-1.637 0-.78.406-1.163.551-1.32.144-.158.315-.198.421-.198.106 0 .211.002.304.006.098.005.231-.038.361.275.137.33.468 1.141.509 1.224.041.083.069.18.014.288-.056.107-.084.175-.167.271-.083.097-.175.215-.25.289-.083.082-.17.172-.073.338.097.165.431.71 0.925 1.15.637.568 1.173.743 1.339.825.166.083.263.07.361-.042.098-.112.417-.487.528-.654.111-.166.222-.138.375-.083.153.056.969.457 1.135.54.166.083.277.125.318.194.041.069.041.405-.103.81z"/></svg>
+            Enviar Pedido a WhatsApp (+58 414-3924368)
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Login Modal -->
+  <div class="modal-overlay" id="admin-login-modal">
+    <div class="modal-box" style="max-width:400px; text-align:center;">
+      <div class="modal-header">
+        <div class="modal-title" style="margin:0 auto;">🔒 Acceso al Panel de Administración</div>
+        <button class="modal-close" onclick="closeModal('admin-login-modal')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="modal-body" style="padding:2rem 1.5rem;">
+        <div style="background:var(--primary-soft); border:1px solid rgba(255,0,36,0.25); border-radius:0px; width:64px; height:64px; display:flex; align-items:center; justify-content:center; margin:0 auto 1.25rem; color:var(--primary);">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+        </div>
+        <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:1.5rem;">
+          Ingresa el PIN de seguridad de administrador para gestionar inventario, stock y ventas:
+        </p>
+        <form onsubmit="verifyAdminPin(event)">
+          <div class="form-group">
+            <input type="password" id="admin-pin-input" class="form-control" placeholder="PIN (Por defecto: 1234)" style="text-align:center; font-size:1.3rem; letter-spacing:4px;" required autofocus>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; padding:0.75rem; font-weight:700;">
+            Ingresar al Panel
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Admin Dashboard & Product Management Modal -->
+  <div class="modal-overlay" id="admin-modal">
+    <div class="modal-box modal-box-large" style="max-width:1150px; max-height:94vh;">
+      <div class="modal-header">
+        <div class="modal-title">
+          <span>⚙️ Panel de Administración - M&M ACCESORIOS</span>
+          <span class="admin-badge-indicator">ADMIN MODE</span>
+        </div>
+        <button class="modal-close" onclick="closeModal('admin-modal')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Admin Navigation Tabs -->
+        <div class="admin-nav-tabs">
+          <button class="admin-tab-btn active" data-tab="dashboard" onclick="switchAdminTab('dashboard')">
+            📊 Resumen de Ventas
+          </button>
+          <button class="admin-tab-btn" data-tab="products" onclick="switchAdminTab('products')">
+            📦 Gestión de Stock y Productos
+          </button>
+          <button class="admin-tab-btn" data-tab="settings" onclick="switchAdminTab('settings')">
+            ⚙️ Ajustes & Respaldos
+          </button>
+        </div>
+
+        <!-- Tab 1: Sales Dashboard & History -->
+        <div class="admin-tab-content" id="tab-dashboard">
+          <!-- KPIs -->
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-icon kpi-icon-sales">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              </div>
+              <div>
+                <div class="kpi-label">Total Ventas</div>
+                <div id="kpi-sales">0</div>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-icon kpi-icon-orders">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+              </div>
+              <div>
+                <div class="kpi-label">Pedidos Realizados</div>
+                <div id="kpi-orders">0</div>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-icon kpi-icon-products">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+              </div>
+              <div>
+                <div class="kpi-label">Productos en Catálogo</div>
+                <div id="kpi-products">0</div>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-icon kpi-icon-stock">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              </div>
+              <div>
+                <div class="kpi-label">Inventario Total</div>
+                <div id="kpi-stock">0</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <h3 style="font-size:1.15rem; font-weight:800; color:var(--text-main);">Historial y Registro de Ventas</h3>
+            <span style="font-size:0.8rem; color:var(--text-muted);">Los pedidos se registran automáticamente cuando el cliente envía a WhatsApp</span>
+          </div>
+
+          <!-- Sales Table -->
+          <div class="admin-table-container">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Orden</th>
+                  <th>Fecha</th>
+                  <th>Cliente</th>
+                  <th>Artículos / Vehículo</th>
+                  <th>Total ($ / Bs)</th>
+                  <th>Estado del Pedido</th>
+                  <th>Acción</th>
+                </tr>
+              </thead>
+              <tbody id="admin-orders-table-body">
+                <!-- Loaded dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab 2: Products & Stock Management -->
+        <div class="admin-tab-content" id="tab-products" style="display:none;">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem; margin-bottom:1.25rem;">
+            <div style="position:relative; flex-grow:1; max-width:400px;">
+              <input type="text" id="admin-product-search" class="form-control" placeholder="Buscar producto por nombre, marca o código...">
+            </div>
+            <button class="btn btn-primary" onclick="openAddProductModal()">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              <span>Nuevo Producto</span>
+            </button>
+          </div>
+
+          <div class="admin-table-container">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Foto</th>
+                  <th>Producto & Código</th>
+                  <th>Marca</th>
+                  <th>Año</th>
+                  <th>Precio ($)</th>
+                  <th>Stock</th>
+                  <th>Estado</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="admin-products-table-body">
+                <!-- Loaded dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab 3: Store Settings & Data Backups -->
+        <div class="admin-tab-content" id="tab-settings" style="display:none;">
+          <div style="max-width:700px; margin:0 auto;">
+            <form onsubmit="saveAdminSettings(event)" style="background:var(--bg-card); border:1px solid var(--border-color); border-radius:var(--radius-lg); padding:1.75rem; margin-bottom:2rem;">
+              <h3 style="font-size:1.15rem; font-weight:800; color:var(--text-main); margin-bottom:1.25rem;">Configuración General</h3>
+              
+              <div class="form-group">
+                <label class="form-label">Número de WhatsApp Receptor (Pedidos)</label>
+                <input type="text" id="cfg-whatsapp" class="form-control" placeholder="584143924368" required>
+                <small style="color:var(--text-dim);">Formato internacional sin signos (ej: 584143924368)</small>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Tasa de Cambio Oficial BCV (Bs. por Dólar)</label>
+                <input type="number" step="0.01" id="cfg-bcv-rate" class="form-control" placeholder="54.20" required>
+                <small style="color:var(--text-dim);">Se actualiza en vivo en todos los precios del catálogo</small>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Nombre del Negocio</label>
+                <input type="text" id="cfg-store-name" class="form-control" placeholder="M&M ACCESORIOS" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Slogan o Descripción Corta</label>
+                <input type="text" id="cfg-store-slogan" class="form-control" placeholder="Alfombras Termoformadas 5D & Floorliners">
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="padding:0.75rem 1.5rem; font-weight:700;">
+                Guardar Configuración
+              </button>
+            </form>
+
+            <div style="background:var(--bg-card); border:1px solid var(--border-color); border-radius:var(--radius-lg); padding:1.75rem;">
+              <h3 style="font-size:1.15rem; font-weight:800; color:var(--text-main); margin-bottom:0.75rem;">Copia de Seguridad y Restauración</h3>
+              <p style="color:var(--text-muted); font-size:0.875rem; margin-bottom:1.25rem;">
+                Descarga un archivo JSON con todos los productos, modificaciones de precios, stock e historial de ventas para guardarlo o transferirlo.
+              </p>
+
+              <div style="display:flex; flex-wrap:wrap; gap:1rem;">
+                <button class="btn btn-secondary" onclick="exportDataBackup()">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                  <span>Descargar Respaldo JSON</span>
+                </button>
+
+                <label class="btn btn-secondary" style="cursor:pointer; margin:0;">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                  <span>Restaurar Respaldo JSON</span>
+                  <input type="file" accept=".json" onchange="importDataBackup(event)" style="display:none;">
+                </label>
+
+                <button class="btn btn-outline" style="border-color:rgba(220,38,38,0.45); color:#dc2626;" onclick="resetToDefaultCatalog()">
+                  Restablecer Catálogo Original (209 productos)
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Edit / Create Modal -->
+  <div class="modal-overlay" id="product-edit-modal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div class="modal-title" id="prod-modal-title">Editar Producto</div>
+        <button class="modal-close" onclick="closeModal('product-edit-modal')">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <form id="prod-form" onsubmit="saveProductForm(event)">
+          <input type="hidden" id="prod-id">
+
+          <div class="form-group">
+            <label class="form-label">Nombre del Producto *</label>
+            <input type="text" id="prod-name" class="form-control" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Marca *</label>
+              <input type="text" id="prod-brand" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Modelo del Vehículo *</label>
+              <input type="text" id="prod-model" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Rango de Años *</label>
+              <input type="text" id="prod-year" class="form-control" placeholder="Ej: 2020-2024" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Código de Parte / Referencia</label>
+              <input type="text" id="prod-code" class="form-control" placeholder="Ej: ADFW334">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Catálogo / Línea *</label>
+              <select id="prod-catalog" class="form-control">
+                <option value="KATD 5D">KATD 5D</option>
+                <option value="PROMAT Floorliners">PROMAT Floorliners</option>
+                <option value="Personalizado">Personalizado</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Tipo de Piezas *</label>
+              <select id="prod-type" class="form-control">
+                <option value="Juego Cabina (3 Piezas)">Juego Cabina (3 Piezas)</option>
+                <option value="Juego Cabina (4 Piezas / 3 Filas)">Juego Cabina (4 Piezas / 3 Filas)</option>
+                <option value="Bandeja Maletero (1 Pieza)">Bandeja Maletero (1 Pieza)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Precio en Dólares ($ USD) *</label>
+              <input type="number" id="prod-price" class="form-control" min="1" step="1" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Unidades en Stock *</label>
+              <input type="number" id="prod-stock" class="form-control" min="0" step="1" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Disponibilidad *</label>
+              <select id="prod-status" class="form-control">
+                <option value="En Stock">En Stock</option>
+                <option value="Preventa">Preventa</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Ruta de Imagen (URL o archivo local)</label>
+              <input type="text" id="prod-image" class="form-control" placeholder="assets/promat_images/page_04.jpg">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Descripción Técnica</label>
+            <textarea id="prod-desc" class="form-control" rows="3"></textarea>
+          </div>
+
+          <div style="display:flex; justify-content:flex-end; gap:0.75rem; margin-top:1.5rem;">
+            <button type="button" class="btn btn-secondary" onclick="closeModal('product-edit-modal')">Cancelar</button>
+            <button type="submit" class="btn btn-primary">Guardar Producto</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Action Button -->
+  <a href="https://wa.me/584143924368?text=Hola%20M%26M%20ACCESORIOS%2C%20quisiera%20asesor%C3%ADa%20para%20comprar%20alfombras%20para%20mi%20carro" target="_blank" class="whatsapp-float" title="Contactar por WhatsApp">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.777.781 2.788.782h.003c3.181 0 5.768-2.586 5.768-5.766 0-3.18-2.587-5.768-5.769-5.768zm3.385 8.163c-.144.405-.837.774-1.17.822-.312.043-.654.062-1.892-.455-1.583-.659-2.588-2.279-2.666-2.384-.078-.105-.644-.858-.644-1.637 0-.78.406-1.163.551-1.32.144-.158.315-.198.421-.198.106 0 .211.002.304.006.098.005.231-.038.361.275.137.33.468 1.141.509 1.224.041.083.069.18.014.288-.056.107-.084.175-.167.271-.083.097-.175.215-.25.289-.083.082-.17.172-.073.338.097.165.431.71 0.925 1.15.637.568 1.173.743 1.339.825.166.083.263.07.361-.042.098-.112.417-.487.528-.654.111-.166.222-.138.375-.083.153.056.969.457 1.135.54.166.083.277.125.318.194.041.069.041.405-.103.81z"/></svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo-wrap">
+            <img src="assets/logo.png" alt="MYM Autoaccesorios" class="footer-logo-img">
+          </div>
+          <p class="footer-desc">
+            Líderes en alfombras termoformadas 5D y Floorliners para vehículos en Venezuela. Diseños a la medida exacta con escaneo láser milimétrico, máxima durabilidad y protección integral de tapicería.
+          </p>
+          <div style="font-size:0.88rem; color:#ffffff;">
+            📞 Contacto WhatsApp Directo: <strong style="color:#ff4d67;">+58 414-3924368</strong>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-title">Empresas de Envío</div>
+          <p style="color:var(--text-muted); font-size:0.85rem; line-height:1.7;">
+            • MRW (Nivel Nacional)<br>
+            • Zoom Envíos<br>
+            • Tealca<br>
+            • Domesa<br>
+            • Entregas y Delivery local
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-title">Métodos de Pago</div>
+          <p style="color:var(--text-muted); font-size:0.85rem; line-height:1.7;">
+            • Pago Móvil (Tasa BCV)<br>
+            • Zelle (USD)<br>
+            • Efectivo en Divisas ($)<br>
+            • Transferencia Bancaria
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2026 M&M ACCESORIOS. Todos los derechos reservados.
+        </div>
+        <div>
+          Catálogo PROMAT & KATD Integrado
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
